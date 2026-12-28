@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ed5428">
+<meta name="description" content="THIS & THAT — the K-pop picking game."><title>THIS & THAT — K-pop Edition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+<header class="masthead"><div class="eyebrow">THE K-POP EDITION</div><div class="brand">THIS<span class="amp">&</span><i>THAT</i></div><div class="subbrand">PICK ONE. NO EXPLANATIONS.</div></header>
+<section class="game" aria-live="polite">
+<div class="topline"><div class="round" id="roundLabel">ROUND 01</div><div class="sound-wrap"><span id="soundStatus">SOUND OFF</span><button class="sound-button" id="soundButton" type="button" aria-label="Toggle original game sound">♪</button></div></div>
+<nav class="categories" aria-label="Game category"><button class="category active" data-category="groups">GROUPS</button><button class="category" data-category="songs">SONGS</button><button class="category" data-category="albums">ALBUMS</button></nav>
+<div class="prompt-block"><p class="kicker" id="categoryKicker">GROUP VS. GROUP</p><h1>THIS <span>OR</span> THAT?</h1><p class="instruction">TWO OPTIONS. ONE PICK. WHAT'S YOUR ANSWER?</p></div>
+<div class="choices" id="choices">
+<button class="choice" id="choiceA" type="button"><span class="choice-tag">THIS</span><span class="choice-name">Loading…</span><span class="choice-meta"></span><span class="choice-mark">↗</span></button>
+<div class="versus" aria-hidden="true">OR</div>
+<button class="choice" id="choiceB" type="button"><span class="choice-tag">THAT</span><span class="choice-name">Loading…</span><span class="choice-meta"></span><span class="choice-mark">↗</span></button>
+</div>
+<section class="result hidden" id="resultPanel"><div class="result-rule"></div><p class="kicker">YOUR PICK IS IN</p><h2 id="resultTitle">YOU PICKED THIS.</h2><p id="resultDescription">Your choice is locked in. Ready for another impossible decision?</p><button class="next-button" id="nextButton" type="button">NEXT ROUND <span>→</span></button></section>
+<footer class="footer"><span>ALL ERAS. ALL THE DEBATES.</span><span>PERSONAL PLAY · COMMUNITY VOTING NOT ENABLED</span></footer>
+</section>
+</main>
+<script src="game-data.js"></script><script src="app.js"></script>
+</body></html>
